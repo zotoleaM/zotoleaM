@@ -1,18 +1,24 @@
-# 💫 About Me:
-🔭 I’m currently working on: Developing my Java Chess Game, the TheRingOfBeauty web platform, and various video editing projects for diverse clients.<br><br>👯 I’m looking to collaborate on: Projects where software meets creativity. I'm also actively looking for job opportunities in Video Production or Junior Developer roles.<br><br>🤝 I’m looking for help with: Refining my coding logic in Java/C++ and mastering advanced cinematography techniques.<br><br>🌱 I’m currently learning: The curriculum at Automatic Control and Computer Science (UNSTPB), new programming languages, and professional motion design.<br><br>⚡ Fun fact: I led a team of 40 members for the only student-led podcast club in my city.
+# Hi, I'm Mihai 👋
 
+Computer Science student at UNSTPB (Faculty of Automatic Control and Computer Science), Bucharest. I build full-stack web apps, workflow automations and products with LLMs inside them.
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/ZotoleaMihai) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/mihai.zotolea) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/mihai-zotolea) 
+**Open to software internships** in web development and automation, in Bucharest or remote in Romania.
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=zotoleaM&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=zotoleaM&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=zotoleaM&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+## Projects
 
----
-[![](https://visitcount.itsvg.in/api?id=zotoleaM&icon=0&color=0)](https://visitcount.itsvg.in)
+- **[Podcast Studio](https://github.com/zotoleaM/podcast-studio)** (in progress): turns raw podcast footage into a first edit. It syncs the cameras, transcribes, picks the cuts by speaker and makes Romanian subtitles. *Python, FFmpeg, WhisperX, React Three Fiber*
+- **[Find Me, Please!](https://github.com/Mihaibbb/findme-please)**: an iOS app that finds your friends at a festival without mobile signal, over a Bluetooth mesh. I was the team captain and built the organizer's macOS dashboard. Hackstage hackathon, team of 5. *Swift, SwiftUI, CoreBluetooth, Node.js*
+- **ChatExpert**: an AI assistant that drafts answers to specialist client questions for accounting firms and insurance brokers. I built the RAG learning loop. AI Bootcamp hackathon by Innovation Labs, team of 4. *Python, FastAPI, Claude API, pgvector*
+- **MedBook**: a white-label booking platform for private clinics, with an AI scribe for visit notes. *Next.js, TypeScript, Supabase, n8n*
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## Tech
+
+- **Languages:** TypeScript, JavaScript, Python, Java, C, C++
+- **Web:** Next.js, React, Node.js, FastAPI, Supabase (PostgreSQL), Vercel, Docker
+- **AI:** Claude API, Gemini API, RAG (pgvector, embeddings)
+- **Automation:** n8n, Zapier, GoHighLevel, Airtable
+- **Video:** Final Cut Pro, Premiere Pro, After Effects
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/mihai-zotolea/)
